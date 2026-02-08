@@ -1,7 +1,6 @@
+.idea/
 .venv/
 __pycache__/
-*.pyc
-.env
+page.html
 db.sqlite3
-fatal_error.png
-debug_error.png
+.env

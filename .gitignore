@@ -1,6 +1,7 @@
 .idea/
 .venv/
 __pycache__/
+results/
 page.html
 db.sqlite3
 .env
